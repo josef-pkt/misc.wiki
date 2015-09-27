@@ -1,0 +1,17 @@
+Overview
+========
+
+kernel based
+------------
+
+
+sieve, series based
+-------------------
+
+
+References - Examples
+---------------------
+
+???
+
+textbooks ?
