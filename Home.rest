@@ -2,3 +2,5 @@ Welcome to the misc wiki!
 
 
 This is the front page
+
+[Pages](https://github.com/josef-pkt/misc//wiki/_pages) 
