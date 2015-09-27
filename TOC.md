@@ -8,6 +8,7 @@ Framework - common features to models
 - prediction
 - inference - cov_type
 - inference - wald_tests
+- inference - comparing models
 - special fit methods
   - constrained
   - penalized
@@ -30,6 +31,7 @@ Topics (generic)
 - nonparametric
 - (mis)specification robustness
 - outlier influence robustness
+- missing values
 
 
 Models
