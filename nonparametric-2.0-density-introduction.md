@@ -1,4 +1,4 @@
-Nonparemtric and Semiparametric density estimation
+Nonparametric and Semiparametric density estimation
 ==================================================
 
 kernel based
