@@ -1,0 +1,38 @@
+Epidemiology
+============
+
+(collecting some information and links, based on a selective overview)
+
+
+packages
+--------
+
+in R: 
+epitools, epibasix  largely rates and proportions
+Epi (danish), maybe bigEPI: focused on modelling, using Poisson for survival besides traditional survival
+
+related to rates and proportions: Exact, exactci, PropCIs, exact2x2
+
+in Stata: epitab in manual `r`
+
+center for decease control, mailing list
+
+course websites
+---------------
+
+http://bendixcarstensen.com/AdvCoh/courses/  from danish group of Epi and bigEpi
+
+
+topics
+------
+
+stats: rates and proportions, hypothesis tests in contingency tables (see issues and PRs for Poisson rates and Binomial proportions)
+
+life tables, Lexis (table for cohort following)
+
+survival
+
+GLM, Poisson
+
+competing risk and multi-state models
+
