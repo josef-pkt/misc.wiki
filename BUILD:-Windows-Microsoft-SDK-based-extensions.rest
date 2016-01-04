@@ -5,6 +5,9 @@ These are some notes setting up a build environment using Microsoft compiler.
 
 Note: Winpython comes with mingw and compiles extensions without extra work
 
+see also https://matthew-brett.github.io/pydagogue/python_msvc.html
+
+
 Python 3.4 - SDK 7 Visual Studio 2010
 -------------------------------------
 
