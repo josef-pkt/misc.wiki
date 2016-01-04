@@ -1,0 +1,36 @@
+Windows Microsoft SDK based extensions
+======================================
+
+These are some notes setting up a build environment using Microsoft compiler.
+
+Note: Winpython comes with mingw and compiles extensions without extra work
+
+Python 3.4 - SDK 7 Visual Studio 2010
+-------------------------------------
+
+**setting up**
+
+- install Windows 10 in a virtual box
+- download and unzip Winpython
+- remove or rename "C:\programs\WinPython-64bit-3.4.3.6\settings\pydistutils.cfg.tmpremove"
+  so it doesn't use mingw
+- download iso file for sdk
+  https://www.microsoft.com/en-us/download/details.aspx?id=8442, the web installer doesn't work on Windows 10
+- open iso file and run "E:\Setup\SDKSetup.exe"   not the top level setup.exe
+  http://stackoverflow.com/questions/30381602/cant-install-visual-studio-2010-on-windows-10
+  The regular setup.exe and the web installer don't recognize that .net 4 is already installed
+  and don't allow installing the compiler. (I skipped installing the .net 4 features to avoid conflicts.)
+
+**build statsmodels**, see also
+https://github.com/cython/cython/wiki/CythonExtensionsOnWindows
+
+- open Windows SDK 7.1 Command Prompt   (from list of programs)
+- run "C:\programs\WinPython-64bit-3.4.3.6\scripts\env.bat" to get the
+  python from Winpython
+
+- SKIP python setup.py build_ext --inplace --compiler=msvc
+- python setup.py bdist_wheel
+
+**install and use**
+
+- install in Winpython and run unit tests
