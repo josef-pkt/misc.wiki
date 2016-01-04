@@ -34,3 +34,36 @@ https://github.com/cython/cython/wiki/CythonExtensionsOnWindows
 **install and use**
 
 - install in Winpython and run unit tests
+
+
+Python 2.7 - SDK 9 Visual Studio 2008
+-------------------------------------
+
+This is relatively easy with SDK prepared for python
+
+download and install "Microsoft Visual C++ Compiler for Python 2.7"
+https://www.microsoft.com/en-ca/download/details.aspx?id=44266
+
+the rest is similar to before, bat file is
+
+``CALL ""C:\Users\josef\AppData\Local\Programs\Common\Microsoft\Visual C++ for Python\9.0\vcvarsall.bat" amd64"``
+
+
+Python 3.5 - SDK 14 Visual Studio 2015
+--------------------------------------
+
+I'm trying to avoid installing 10 GB of Visual Studio. The download of community edition is around 2.5 GB.
+
+I finally found the technical preview which works: 
+"Microsoft Visual C++ Build Tools 2015 Technical Preview"
+https://www.microsoft.com/en-us/download/details.aspx?id=49983
+
+Installing this still asks for up to 6 GB available space. 
+(I'm short in my virtualbox. I downloaded offline installer outside of virtualbox and the install didn't take so much space.)
+
+The rest is similar to the other cases, the bat file for the build environment is
+
+``CALL "C:\Program Files (x86)\Microsoft Visual C++ Build Tools\vcbuildtools.bat" amd64``
+
+(inferred from shortcut to build command prompt, as in the other cases.)
+
