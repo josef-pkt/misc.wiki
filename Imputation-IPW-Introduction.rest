@@ -1,0 +1,47 @@
+Imputation and Inverse Probability Weighting
+============================================
+
+see also treatment effects (doesn't exist yet)
+
+cross-links
+-----------
+
+
+Use cases
+---------
+
+- informative missing observations, MAR, e.g. dropouts in panel data
+- treatment effects estimation
+- imputation of missing data in general
+- related: survey sample weighting
+- related: matching 
+- related: selection models
+
+Methods
+-------
+
+Probability Weighting
+
+- IPW
+- DR
+- Propensity score as additional regressor
+
+
+Imputation 
+
+- MICE
+- panel data
+- time series
+
+
+References
+----------
+
+First Round: IPW and DR for treatment effects estimation, starting point Stata  (June 2015)
+....... 
+https://github.com/statsmodels/statsmodels/pull/2455
+
+Second Round: IPW and DR for MAR observations, especially GEE type (2016-03-21)
+
+
+
