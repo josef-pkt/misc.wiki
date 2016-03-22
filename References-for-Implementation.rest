@@ -1,0 +1,62 @@
+References for Implementation
+=============================
+
+We need a collection of references that have been used in the implementation of various models. I also need to to collect my notes.
+
+(currently planned only or mainly for parts that I worked on.)
+
+General
+-------
+
+Green, Wooldridge (2x), Cameron and Trivedi (2x)
+Hilbe (used by Skipper)
+various Stata manuals and SAS documentation, R some vignettes (but most not comprehensive enough)
+MacKinnon (not yet directly used for implementation, but good background reading)
+
+GMM
+---
+Greene
+free textbooks: Bruce Hansen (main source for implementation), McFadden (last round)
+others free textbooks: Eric Zivot, Kevin Sheppard
+
+main articles: ???
+
+Treatment effects
+-----------------
+
+Stata manual
+many articles
+main articles: ???
+
+Diagnostic tests
+----------------
+
+standard LM tests: Greene and articles
+
+outlier influence: SAS, 
+
+
+Robust Sandwich covariances
+---------------------------
+
+general: Greene, White, Stata
+cluster robust: Cameron, Miller and ..., 
+panel data HAC sandwich: Peterson, driscoll-Stata ?
+HAC: ??? just basic?
+HC: Skipper's implementation, MacKinnon?
+
+
+Stats - Power
+-------------
+
+(packages: G*Power, R:pwr)
+???
+
+Stats - Proportion
+------------------
+
+???  SAS
+
+
+
+
