@@ -8,7 +8,7 @@ https://www.pearsonhighered.com/program/Zar-Biostatistical-Analysis-5th-Edition/
 
 ## Notes
 
-Mainly because someone used it in a PR, IIRC.
+Mainly because someone used it in a PR, IIRC.   
 I didn't look at it. Based on TOC it looks rather basic.
 
 ## TOC
