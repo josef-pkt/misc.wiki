@@ -1,3 +1,6 @@
+tb: Biostatisticall Methods   Lachine
+=====================================
+
 Reference
 ---------
 
@@ -6,6 +9,7 @@ Lachin, John M. 2010. Biostatistical Methods: The Assessment of Relative Risks. 
 website, online material (not checked)
 
  http://ca.wiley.com/WileyCDA/WileyTitle/productCd-0470508221.html
+
  http://www.bsc.gwu.edu/bsc/webpage.php?no=30
 
 
