@@ -1,5 +1,5 @@
-tb: Biostatisticall Methods   Lachine
-=====================================
+tb: Biostatistical Methods   Lachin
+===================================
 
 Reference
 ---------
