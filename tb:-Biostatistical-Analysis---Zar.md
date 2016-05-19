@@ -9,7 +9,7 @@ https://www.pearsonhighered.com/program/Zar-Biostatistical-Analysis-5th-Edition/
 ## Notes
 
 Mainly because someone used it in a PR, IIRC.   
-I didn't look at it. Based on TOC it looks rather basic.
+I didn't look at it. Based on TOC it looks restricted to basic methods (scipy.stats or statsmodels.stats).
 
 ## TOC
 
