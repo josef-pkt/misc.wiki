@@ -31,7 +31,7 @@ list based on what I remember right now
 
 - G+Power  
   power calculation, I never used it but I used their documentation for implementation
-- StatXact, ...  
+- StatXact, ...  or is it PASS (don't remember right now)
   partially very good documentation (including typos or copy-paste errors), used as background for implementing some functions. I never used it.
 
 several others that I never used, but maybe checked the documentation or explanation of specific items, as far as publicly available:
