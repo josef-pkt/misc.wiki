@@ -14,6 +14,11 @@ I didn't look at it at all but looks like good coverage based on TOC.
 
 I coded all the power functions based on articles and references in and documentation of other statistical packages.
 
+A brief look at their chapter 4 on proportions: Pretty verbose, many comparisons across statistical packages, no theory or background on the different version of tests (e.g. appendix to the chapter just states that one reference derived one version and another reference derived another version that uses parameter under the Null. The first is Wald, the second is Score, based on very brief look.) Doesn't seem to include formulas for exact calculations, and only seems to have sample size formulas.
+It has a long list of references at the end of the chapter.
+
+PASS documentation looks better as formula reference.
+
 ## TOC 3
 
 1 Brief Review of Hypothesis Testing Concepts/Issues and Confidence Intervals 1
