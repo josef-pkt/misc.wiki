@@ -1,3 +1,49 @@
+Reference
+---------
+
+Lachin, John M. 2010. Biostatistical Methods: The Assessment of Relative Risks. Wiley Series in Probability and Statistics. Hoboken, NJ, USA: John Wiley & Sons, Inc. http://doi.wiley.com/10.1002/9780470907412.
+
+website, online material (not checked)
+
+ http://ca.wiley.com/WileyCDA/WileyTitle/productCd-0470508221.html
+ http://www.bsc.gwu.edu/bsc/webpage.php?no=30
+
+
+
+
+Notes
+-----
+
+I didn't read anything of it. I read related articles.
+
+Interesting part is emphasis on risk and proportions, 
+i.e. stats.proportion and related, logit and loglinear poisson
+
+
+
+TOC 1
+-----
+
+- 1. - Biostatistics and Biomedical Science
+- 2. - Relative Risk Estimates and Tests for Independent Groups
+     - stats proportion, contingency table
+- 3. - Sample Size, Power, and Efficiency
+     - stats proportion, power, weightstatws, ...
+- 4. - Stratified-Adjusted Analysis for Independent Groups
+- 5. - Case-Control and Matched Studies
+- 6. - Applications of Maximum Likelihood and Efficient Scores
+- 7. - Logistic Regression Models
+     - GLM, Logit, Related: Probit
+     - ...
+- 8. - Analysis of Count Data
+     - GLM, Poisson, NegativeBinomial
+- 9. - Analysis of Event-Time Data
+- Appendix - Statistical Theory
+
+
+TOC 2
+-----
+
 1 Biostatistics and Biomedical Science.
 
 1.1 Statistics and the Scientific Method.
