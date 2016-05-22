@@ -11,6 +11,10 @@ general articles
 - GLM, LEF. discrete
 - count models
 - ...
+- modified distributions
+  - mixtures
+  - truncation and censoring
+  - ,,,
 
 
 ### estimators
@@ -85,13 +89,21 @@ for each
 ### general theoretical background
 
 - specification, score, conditional moment, ... tests
-- 
+- ...
+
 ???
-(for myself I don't sort by level)
+
+(for myself I don't sort by difficulty level)
 
 
 ## Some topics
 
-treatment, IPW, imputation, double robust, ...
+not clear if or how they fit in a categorization
+
+- treatment, IPW, imputation, double robust, ...
+- endogeneity, IV, ...
+- sample selection
+- random effects, coefficients, "hierarchical"
+
 
 
