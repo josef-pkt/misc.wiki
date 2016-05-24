@@ -47,6 +47,7 @@
   - TE-GMM
   - MICE and imputation, 
   - missing values in longitudinal
+  - more causal, mediation, fixed effects/D.i.D.
 
 - **TSA** - ???
   - VAR/VECM
@@ -75,6 +76,7 @@
 - misc ???  
   topics spread out not sorted
   - theory, general, various specific topics, ...
+  - inequality constraints, inference
 
 - heteroscedasticity and **dispersion** models
   - linear model
@@ -92,7 +94,17 @@
 - Copulas
 - ...
 
-  
+
+**missing**
+
+- **big** models, distributed  
+  models,   
+  algorithms  
+
+- power
+
+- margins and prediction  
+  derived parameters of interest, effects, e.g. risk ratio
 
 
 
