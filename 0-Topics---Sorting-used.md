@@ -70,7 +70,16 @@
   topics spread out not sorted
   - theory, general, various specific topics, ...
 
-older topics, not implemented
+- heteroscedasticity and dispersion models
+  - linear model
+  - GLM
+
+- transformation of endog
+  - box-cox, log-linearized
+  - retransformation, smearing
+
+
+**older topics**, not implemented
 
 - Bootstrap background, what and where???
 - GARCH
