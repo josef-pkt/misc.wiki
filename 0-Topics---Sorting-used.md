@@ -20,6 +20,12 @@
 - **mixed** models
   - computation for linear model
   - numerical integration for GLM and nonlinear models
+
+- discrete choice, **multinomial**
+  - conditional logit
+  - ordinal
+  - nested
+
 - **cov**, robust sandwiches
   - sandwiches not sorted ?
   - general estimation for cov, large, robust, ... psd-approximation
@@ -70,11 +76,11 @@
   topics spread out not sorted
   - theory, general, various specific topics, ...
 
-- heteroscedasticity and dispersion models
+- heteroscedasticity and **dispersion** models
   - linear model
   - GLM
 
-- transformation of endog
+- **transformation** of endog
   - box-cox, log-linearized
   - retransformation, smearing
 
