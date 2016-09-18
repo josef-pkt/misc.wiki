@@ -15,4 +15,6 @@ Myers, Jessica A., Jeremy A. Rassen, Joshua J. Gagne, Krista F. Huybrechts, Seba
 
 Pearl, Judea. 2011. “Invited Commentary: Understanding Bias Amplification.” American Journal of Epidemiology 174 (11): 1223–27. doi:10.1093/aje/kwr352.
 
+The following provides an introduction to causal graphs with an example for bias amplification
+Pearl, Judea. 2013. “Linear Models: A Useful ‘Microscope’ for Causal Analysis.” Journal of Causal Inference 1 (1): 155–170. doi:10.1515/jci-2013-0003.
 
