@@ -1,0 +1,26 @@
+Robust Multivariate Statistics
+==============================
+
+Covariance, Scatter, Location
+-----------------------------
+
+outlier robust estimators for location and scatter or for scatter only
+
+basic
+~~~~~
+
+
+
+high breakdown
+~~~~~~~~~~~~~~
+
+MCD
+
+
+Tyler
+~~~~~
+
+
+M-estimator
+~~~~~~~~~~~
+
