@@ -38,6 +38,8 @@
   - kde, 
   - kernel regression, ...
   - series estimators, semi-nonparametric
+  - differencing based estimators
+  - binned estimators, kde, kernel regression
 
 - **proportion, rates**, ...
   no subcategories, not sorted
