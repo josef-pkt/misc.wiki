@@ -1,0 +1,19 @@
+Count data - Poisson rates - References
+=======================================
+
+power
+-----
+Implementation mainly based on Zhu 2017, see also Zhu and Lakkis 2014
+
+
+
+References
+----------
+
+.. [#] PASS documentation
+
+.. [#] Zhu, Haiyuan. 2017. “Sample Size Calculation for Comparing Two Poisson or Negative Binomial Rates in Noninferiority or Equivalence Trials.” Statistics in Biopharmaceutical Research, March. https://doi.org/10.1080/19466315.2016.1225594
+
+.. [#] Zhu, Haiyuan, and Hassan Lakkis. 2014. “Sample Size Calculation for Comparing Two Negative Binomial Rates.” Statistics in Medicine 33 (3): 376–87. https://doi.org/10.1002/sim.5947.
+
+
