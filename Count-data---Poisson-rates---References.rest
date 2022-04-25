@@ -1,7 +1,23 @@
 Count data - Poisson rates - References
 =======================================
 
-power
+One sample
+----------
+based on Barker 2002, Swift 2009, and Patil and Kulkarni 2012
+
+Two samples
+-----------
+
+Ratio
+~~~~~
+based mainly on Gu et al 2008
+
+
+Diff
+~~~~
+based mainly on Ng et al 2007
+
+Power
 -----
 Implementation mainly based on Zhu 2017, see also Zhu and Lakkis 2014
 
@@ -9,6 +25,31 @@ Implementation mainly based on Zhu 2017, see also Zhu and Lakkis 2014
 
 References
 ----------
+
+.. [1] Barker, Lawrence. 2002. “A Comparison of Nine Confidence Intervals
+   for a Poisson Parameter When the Expected Number of Events Is ≤ 5.”
+   The American Statistician 56 (2): 85–89.
+   https://doi.org/10.1198/000313002317572736.
+.. [2] Patil, VV, and HV Kulkarni. 2012. “Comparison of Confidence
+   Intervals for the Poisson Mean: Some New Aspects.”
+   REVSTAT–Statistical Journal 10(2): 211–27.
+.. [3] Swift, Michael Bruce. 2009. “Comparison of Confidence Intervals for
+   a Poisson Mean – Further Considerations.” Communications in Statistics -
+   Theory and Methods 38 (5): 748–59.
+   https://doi.org/10.1080/03610920802255856.
+
+.. [#] Gu, Ng, Tang, Schucany 2008: Testing the Ratio of Two Poisson Rates,
+   Biometrical Journal 50 (2008) 2
+
+.. [#] Ng, H. K. T., K. Gu, and M. L. Tang. 2007. “A Comparative Study of
+   Tests for the Difference of Two Poisson Means.”
+   Computational Statistics & Data Analysis 51 (6): 3085–99.
+   https://doi.org/10.1016/j.csda.2006.02.004.
+
+.. [#] Krishnamoorthy, K., Jie Peng, and Dan Zhang. 2016. “Modified Large
+   Sample Confidence Intervals for Poisson Distributions: Ratio, Weighted
+   Average, and Product of Means.” Communications in Statistics - Theory
+   and Methods 45 (1): 83–97. https://doi.org/10.1080/03610926.2013.821486.
 
 .. [#] Li, Yanhong, John J. Koval, Allan Donner, and G. Y. Zou. 2010. “Interval Estimation for the Area under the Receiver Operating Characteristic Curve When Data Are Subject to Error.” Statistics in Medicine 29 (24): 2521–31. https://doi.org/10.1002/sim.4015.
 
